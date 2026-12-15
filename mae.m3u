@@ -268,7 +268,8 @@ https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" group-title="Notícias" tvg-logo="https://i.imgur.com/HZDRG0K.png" tvg-quality="720p",Record News
 http://170.83.16.50/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="RecordTv.br" group-title="Notícias" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/10/Logotipo_da_Record.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",Record Tv
-https://iptv.vivatele.com:443/live/viva_padrao/viva2384/13.m3u8
+https://list.iptvcat.net/my_list/s/be58c83f7af54384dfac16a91eb5db8a.m3u8
+##https://iptv.vivatele.com:443/live/viva_padrao/viva2384/13.m3u8
 ##http://gerenciar.vivatele.com/live/viva_padrao/viva2384/13
 ##https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" group-title="Notícias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" tvg-quality="720p",SBT News
